@@ -1,4 +1,4 @@
-# Webページの確認レポート
+# 自動確認レポート
 
 対象: https://example.com/
 確認日時（UTC）: {{CHECKED_AT}}
