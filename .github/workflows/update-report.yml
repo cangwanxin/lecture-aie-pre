@@ -25,11 +25,10 @@ jobs:
           command -v sed
           command -v date
           command -v curl
-
       - name: Generate the report
         run: |
-          chmod +x pre_day2/generate.sh
-          ./pre_day2/generate.sh
+          docker build -t report-generator pre_day2
+          docker run --rm -v "${{ github.workspace }}/pre_day2:/work" report-generator
 
       - name: Commit the changed report
         run: |
